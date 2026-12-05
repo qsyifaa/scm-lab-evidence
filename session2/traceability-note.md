@@ -1,4 +1,3 @@
-cat << 'EOF' > session2/traceability-note.md
 | Field | Value |
 |---|---|
 | Change request / Issue | #1 https://github.com/qsyifaa/scm-lab-evidence/issues/1 |
